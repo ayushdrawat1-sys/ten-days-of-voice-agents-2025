@@ -12,7 +12,7 @@ We just launched **Murf Falcon** – the consistently fastest TTS API, and you'r
 
 - One task to be provided everyday along with a GitHub repo for reference
 - Build a voice agent with specific personas and skills
-- Post on GitHub and share with the world on LinkedIn!
+- Post on GitHub and share with the world on LinkedIn
 
 ## Repository Structure
 
